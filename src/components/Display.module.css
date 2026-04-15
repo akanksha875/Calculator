@@ -1,0 +1,12 @@
+.display{
+    margin-top: 8px;
+    margin-left: 8px;
+    width:379px;
+    height: 190px;
+    font-size: 50px; /*htmlFor the text inside display box*/
+    border-radius: 10px;
+    border: 2px rgba(27, 3, 3, 0.26) solid;
+    text-align: right;
+    padding-top: 100px;
+    padding-right: 10px;
+}

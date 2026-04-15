@@ -1,0 +1,15 @@
+.calculator{
+    border: 2px rgba(114, 65, 65, 0.608) solid;
+    width:400px;
+    border-radius: 15px;
+    height: 91vh; 
+    margin-top: 40px;   
+    margin-left: 570px;   
+}
+body{
+    background-image: url("calc1.jpg");
+    background-size: cover;   
+    background-position: center;  
+    background-repeat: no-repeat;
+    height: 100vh;
+}

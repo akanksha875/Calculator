@@ -1,0 +1,17 @@
+.buttons-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap:wrap;
+    gap:25px;
+    border: 2px rgba(0, 0, 0, 0.34) solid;
+    border-radius: 13px;
+    margin:12px;
+    padding: 10px;
+}
+.button{
+    width:65px;
+    height:65px;
+    border-radius: 50%;
+    border: 2px rgba(0, 0, 0, 0.488) solid;
+    font-size: 20px;
+}
